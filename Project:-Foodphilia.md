@@ -62,7 +62,7 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 ***
 
 
-**1. Admin: **control other users
+**1. Admin:** control other users
 **2. Owner: **own restaurants which can be viewed by other users
 **3. Customer: **leave message under restaurants, faqs and blogs which can be viewed by other users
 **4. Professional: **own blogs which can be viewed by other users
