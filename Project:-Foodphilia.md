@@ -35,44 +35,63 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 
 **1. Restaurant** can be searched from Yelp API and can be created by 'owner' type of users. It contains restaurant informations like title, location, price, image and rating, etc.
+
 **2. Review** can be added by customers under a restaurant. It contains a rating and a text content.
+
 **3. Blog** can be created by a 'professional' type of user and other users can write text reviews under a blog. Blog contains images, rating and text contents.
+
 **4. FAQ** can be created by all users including 'support' stuffs and except 'anonymous' type of users. A FAQ may have follow-up questions and answers.
 ### Users
 ***
 
 
 **1. Admin:** administrator
+
 **2. Owner:** restaurant owner
+
 **3. Customer:** usual customer
+
 **4. Professional:** professional bloggers who can get paid and post some long blogs
-**5. Support: **technical support stuffs who can answer technical problems
-**6. Anonymous: **users who do not login
+
+**5. Support: ** technical support stuffs who can answer technical problems
+
+**6. Anonymous: ** users who do not login
 ### Users' Goals
 
 ***
 
 **1. Admin:** control the website
+
 **2. Owner:** control the restaurants ownered by them
-**3. Customer: **seek restaurants and food blogs and then leave reviews
-**4. Professional: **create professional food blogs
-**5. Support: **answer frequently answered questions
+
+**3. Customer: ** seek restaurants and food blogs and then leave reviews
+
+**4. Professional: ** create professional food blogs
+
+**5. Support: ** answer frequently answered questions
+
 **6. Anonymous:** view restaurants, blogs and faqs
+
 ### User Relation with Users
 ***
 
-
 **1. Admin:** control other users
-**2. Owner: **own restaurants which can be viewed by other users
-**3. Customer: **leave message under restaurants, faqs and blogs which can be viewed by other users
-**4. Professional: **own blogs which can be viewed by other users
-**5. Support: **manipulate faqs which can be viewed by other users
-**6. Anonymous: **can view objects created by other users
+
+**2. Owner: ** own restaurants which can be viewed by other users
+
+**3. Customer: ** leave message under restaurants, faqs and blogs which can be viewed by other users
+
+**4. Professional: ** own blogs which can be viewed by other users
+
+**5. Support: ** manipulate faqs which can be viewed by other users
+
+**6. Anonymous: ** can view objects created by other users
+
 ### User Relation with Domain Objects
 ***
 
 
-**All users **(including anonymous)
+**All users ** (including anonymous)
 
 ​1) can search restaurant and view search result
 
@@ -82,7 +101,7 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 ​4) can view faqs
 
-**1. Admin **can do most of the CRUD operations.
+**1. Admin ** can do most of the CRUD operations.
 
 **2. Owner**
 
