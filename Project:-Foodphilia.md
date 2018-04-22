@@ -53,9 +53,9 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 **4. Professional:** professional bloggers who can get paid and post some long blogs
 
-**5. Support: ** technical support stuffs who can answer technical problems
+**5. Support:** technical support stuffs who can answer technical problems
 
-**6. Anonymous: ** users who do not login
+**6. Anonymous:** users who do not login
 ### Users' Goals
 
 ***
@@ -64,11 +64,11 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 **2. Owner:** control the restaurants ownered by them
 
-**3. Customer: ** seek restaurants and food blogs and then leave reviews
+**3. Customer:** seek restaurants and food blogs and then leave reviews
 
-**4. Professional: ** create professional food blogs
+**4. Professional:** create professional food blogs
 
-**5. Support: ** answer frequently answered questions
+**5. Support:** answer frequently answered questions
 
 **6. Anonymous:** view restaurants, blogs and faqs
 
@@ -77,21 +77,21 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 **1. Admin:** control other users
 
-**2. Owner: ** own restaurants which can be viewed by other users
+**2. Owner:** own restaurants which can be viewed by other users
 
-**3. Customer: ** leave message under restaurants, faqs and blogs which can be viewed by other users
+**3. Customer:** leave message under restaurants, faqs and blogs which can be viewed by other users
 
-**4. Professional: ** own blogs which can be viewed by other users
+**4. Professional:** own blogs which can be viewed by other users
 
-**5. Support: ** manipulate faqs which can be viewed by other users
+**5. Support:** manipulate faqs which can be viewed by other users
 
-**6. Anonymous: ** can view objects created by other users
+**6. Anonymous:** can view objects created by other users
 
 ### User Relation with Domain Objects
 ***
 
 
-**All users ** (including anonymous)
+**All users** (including anonymous)
 
 ​1) can search restaurant and view search result
 
@@ -101,7 +101,7 @@ For the third, we use Google Maps JS API (not the static one) to enable more ope
 
 ​4) can view faqs
 
-**1. Admin ** can do most of the CRUD operations.
+**1. Admin** can do most of the CRUD operations.
 
 **2. Owner**
 
