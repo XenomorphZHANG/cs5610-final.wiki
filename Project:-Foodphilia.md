@@ -131,7 +131,8 @@ can create faqs
 
 **5. Support staffs**
 
-can manipulate faq
+can manipulate faqs
+
 **6. Anonymous** do not have special operations
 
 ### Domain Relation with Domains
